@@ -3,6 +3,7 @@ import {FormBuilder,FormGroup,Validators} from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { MovieService } from '../../services/movie';
 import { MovieModel } from '../../movie';
+import { Observable } from 'rxjs';
 
 
 @Component({
@@ -16,6 +17,10 @@ export class MovieUpdate implements OnInit{
   movieForm: FormGroup;
 
   movieId: number = 0;
+
+  movies$ = Observable<MovieModel[]>;
+
+  hasMovieId: boolean=false;
 
   movieNotFound: boolean = false;
 

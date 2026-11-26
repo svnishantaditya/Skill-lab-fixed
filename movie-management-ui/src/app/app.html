@@ -1,4 +1,15 @@
-<h1> My First Angular Application </h1>
-<app-movie></app-movie>
-<app-movielist></app-movielist>
-<app-movie-create></app-movie-create>
+<nav>
+  <a routerLink="/movies" routerLinkActive="active">
+    Get All Movies
+  </a> 
+
+  <a routerLink="/movie-create" routerLinkActive="active">
+    Create Movie
+  </a>
+
+  <a routerLink="/movie-by-id" routerLinkActive="active">
+    Get Movie by ID
+  </a> 
+</nav>
+
+<router-outlet></router-outlet>

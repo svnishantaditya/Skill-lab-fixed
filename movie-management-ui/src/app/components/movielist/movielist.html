@@ -27,6 +27,12 @@
             <td>{{ movie.releaseYear }}</td>
 
             <td>
+                <button [routerLink]="['/update-movie',movie.movieId]">
+                    Update
+                </button>
+            </td>
+
+            <td>
                 <button (click)="deleteMovie(movie.movieId)">
                     Delete
                 </button>
