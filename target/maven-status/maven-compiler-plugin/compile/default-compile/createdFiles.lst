@@ -1,0 +1,12 @@
+in\ac\bms\exception\DuplicateMovieException.class
+in\ac\bms\MovieLoggingRunner.class
+in\ac\bms\PredefinedExceptionRunner.class
+in\ac\bms\MovieCRUDRunner.class
+in\ac\bms\exception\InvalidMovieException.class
+in\ac\bms\MovieRunner.class
+in\ac\bms\service\MovieService.class
+in\ac\bms\exception\MovieNotFoundException.class
+in\ac\bms\ExceptionRunner.class
+in\ac\bms\service\MovieValidationService.class
+in\ac\bms\entity\Movie.class
+in\ac\bms\MovieExceptionRunner.class
