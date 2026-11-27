@@ -22,6 +22,8 @@ export class MovieCreate {
     private router: Router
   ) {
     this.movieForm = this.fb.group({
+      movieId: [null, [Validators.required, Validators.min(1)]],
+
       movieName: ['', [Validators.required, Validators.minLength(2)]],
 
       director: ['', Validators.required],
@@ -49,7 +51,9 @@ export class MovieCreate {
       },
       error: (error) => {
         console.log(error);
-        alert('Unable to create movie. Check the Movie ID or other details.');
+        const details = typeof error.error === 'string' ? error.error : error.message;
+        const status = error.status ? `HTTP ${error.status}: ` : '';
+        alert(`Unable to create movie. ${status}${details}`);
       }
     });
   }

@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.*;
 import in.ac.bms.datajpa.entity.Movie;
 import in.ac.bms.datajpa.service.MovieService;
 
+@CrossOrigin(origins = "http://localhost:4200")
 @RestController
 @RequestMapping("/api/movies")
 public class MovieController {
