@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { MovieModel } from '../../movie';
-import { MovieService } from '../../services/movie'
+import { MovieService } from '../../services/movie-new'
 /*
 @Component({
   selector: 'app-showmovie',
@@ -30,17 +30,15 @@ export class Showmovie {
 
   getMovieById(): void {
 
-    this.selectedMovie =
-      this.movieService.getMovieById(Number(this.movieId));
-
-    if (this.selectedMovie) {
-
-      this.message = '';
-
-    } else {
-
-      this.message = 'Movie Not Found';
-
-    }
+    this.movieService.getMovieById(Number(this.movieId)).subscribe({
+      next: (movie) => {
+        this.selectedMovie = movie;
+        this.message = movie ? '' : 'Movie Not Found';
+      },
+      error: () => {
+        this.selectedMovie = undefined;
+        this.message = 'Movie Not Found';
+      },
+    });
   }
 }

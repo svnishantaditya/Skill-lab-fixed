@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { Observable } from 'rxjs';
 import { MovieModel } from '../../movie';
-import { MovieService } from '../../services/movie';
+import { MovieService } from '../../services/movie-new';
 
 @Component({
   selector: 'app-movielist',

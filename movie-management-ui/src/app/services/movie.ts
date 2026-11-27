@@ -104,7 +104,7 @@ export class MovieService {
 
         const index = this.movies.findIndex(movie => movie.movieId === movieId);
 
-        if (index !== -1) {
+        if (index === -1) {
             return false;
         }
 

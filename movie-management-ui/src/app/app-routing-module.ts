@@ -39,7 +39,7 @@ const routes: Routes = [
   },
 
   {
-    path: 'movie-update',
+    path: 'update-movie/:movieId',
     component: MovieUpdate
   },
 
